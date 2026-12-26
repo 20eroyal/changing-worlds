@@ -1,0 +1,34 @@
+CHANGING WORLDS    /    TheBotWhisperer
+
+Thirty-six places in time from seven films. Fly through the sets in Minecraft Java Edition 26.4.1.
+
+Unzip the download. Copy the folder called ChangingWorlds that contains level.dat into your Java saves folder. Keep any existing save under its own name. Open Changing Worlds in Singleplayer with chat enabled. Give the view a few seconds to load.
+
+Try this first. Fly over the lava river, look down and open chat with T. Click City. You should be looking down from the same spot over the modern streets. Try Ice, Mills or Trees. Can you find a place high enough to see the sky in every age? If you are inside a hill or building, hold Space to fly up. You are in spectator mode.
+
+Press T again to see Earlier, Later and Time travel. Click All films for the other six worlds. Type /function cw:years for the timeline, /function cw:menu for all the films or /function cw:go/24 for the first valley view. Time travel keeps your position and angle while you are within the valley. A move from another film starts on the original camera mark. Each era is a separate Minecraft build. Wait for the chunks to load between jumps.
+
+Controls. Use WASD to fly, Space to rise, Shift to descend and the scroll wheel to change speed. Try 14 to 18 chunks if your computer can handle it. Hide the interface with F1 for screenshots.
+
+Follow the little red boat from the lighthouse to the seabed. Fly through the breach in the dam and look back at the tower. Find the old weather station in the new forest on Mars. See how far the small pieces of the moon have traveled. In the Atlantic valley, match the blue bands in the two cliffs. At Chicxulub, turn toward the water and fly straight up above the cenote. Switch to Map to trace the buried crater rim. There are four quick stops for One valley in the main menu. Time travel opens the full set of twelve.
+
+These stops are different areas in one spectator save. Each holds a single moment. The moving cameras, music, sky, rain, water effects and lighting in the films belong to the edit. Large sets have scenery at the edges. If you fly out, choose a stop to return. Use a duplicate copy if you want to change blocks.
+
+Planetary data
+
+The Mars globe uses the MOLA Mission Experiment Gridded Data Record from NASA's Mars Global Surveyor via the Planetary Data System.
+https://pds-geosciences.wustl.edu/missions/mgs/megdr.html
+
+Earth. Rotations and coastlines adapted from the EarthByte Group, University of Sydney. Global plate model by Müller et al. (2019), Young et al. (2018), Cao et al. (2020) and Torsvik et al. (2019). Coastlines include GSHHG by Wessel and Smith (1996), Soluri and Woodson (1990), Bohlander and Scambos (2007), Gorny (1977) and arc ages by Johansson et al. (2018). Data released under CC BY 3.0. Adapted by TheBotWhisperer to a simplified Minecraft globe with Africa fixed, adjusted shelves and reprojected modern relief.
+https://www.earthbyte.org/gplates-2-3-software-and-data-sets/
+https://www.earthbyte.org/webdav/ftp/incoming/mchin/plate-models/MULLER2019/
+https://creativecommons.org/licenses/by/3.0/
+
+Elevation adapted from Scripps SRTM15+ v2.7, Tozer et al. (2019), via the 10 arc-minute IGPP grid distributed by GMT.
+https://www.generic-mapping-tools.org/remote-datasets/earth-relief.html
+
+Mexico. Locations adapted from SEMARNAT, Yucatán peninsula, Cenotes layer. 669 mapped features are in the crop. The pools are very wide for their scale and some merge. Land outline from Natural Earth 1:10m land polygons.
+https://geomaticasig1.semarnat.gob.mx/arcgis/rest/services/Pen_Yucatan/Ambiental_Agua/MapServer/25
+https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/
+
+Landscapes are artistic interpretations. Dimensions, elevation, orbital distances and the unfolding of events are compressed for the films. The lighthouse, village, observatory, river valley and Martian habitats are fictional. Independent fan production, unaffiliated with Mojang or Microsoft.
